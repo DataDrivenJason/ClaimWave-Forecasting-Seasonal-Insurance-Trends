@@ -75,7 +75,7 @@ jupyter notebook Healthcare_insurance_notebook.ipynb
 #  📚 Author
 Jason McGrath
 - email: jasonmcgrathbusiness@gmail.com
-- UCD: Economics and Data Analytics
+- UCD: MSc: Economics and Data Analytics
 
 
 
